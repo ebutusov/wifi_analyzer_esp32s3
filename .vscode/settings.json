@@ -1,0 +1,17 @@
+{
+  "idf.currentSetup": "E:\\Code\\esp\\v6.1\\esp-idf",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  },
+  "clangd.path": "C:\\Espressif\\tools\\esp-clangd\\esp-21.1.3_20260408\\esp-clangd\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=d:\\Home\\Code\\Projects\\ESP32\\s3_amoled_wifi_analyzer\\build"
+  ],
+  "idf.port": "COM6",
+  "idf.flashType": "UART"
+}
